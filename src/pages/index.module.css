@@ -206,6 +206,16 @@
   align-items: center;
 }
 
+.splitReverse {
+  /* 文字在左、圖卡在右。 */
+  grid-template-columns: 1fr 1.1fr;
+}
+
+.reportNote {
+  font-size: 1rem !important;
+  color: var(--td-muted) !important;
+}
+
 .splitVisual {
   display: flex;
   justify-content: center;

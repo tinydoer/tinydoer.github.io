@@ -520,5 +520,17 @@
   },
   "home.characters.pickBody": {
     "message": "The very first page of the app lets you choose a character to train with, right next to the easy mode switch. Change your mind any time in Settings."
+  },
+  "home.report.title": {
+    "message": "Finish, then let your family know"
+  },
+  "home.report.body": {
+    "message": "Every time you finish, the app makes a progress card for today: the exercises you did, the reps in each set, how many days you've trained this week, with any newly mastered skill highlighted. Tap Share to send it to the family group chat on LINE or any messenger, so they know you moved today."
+  },
+  "home.report.note": {
+    "message": "The app never goes online and never sends anything on its own. Whether to share, and with whom, is up to you."
+  },
+  "home.report.alt": {
+    "message": "Today's progress card: a shiba demonstrating today's three exercises, with 3 exercises, 12 min, 3 days this week, and a newly mastered skill"
   }
 }

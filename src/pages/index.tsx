@@ -12,6 +12,7 @@ import {
   CalendarCheck,
   Footprints,
   GitBranch,
+  HeartHandshake,
   Lock,
   Moon,
   PawPrint,
@@ -367,9 +368,53 @@ function ShareCards(): ReactNode {
   );
 }
 
-function Privacy(): ReactNode {
+function FamilyReport(): ReactNode {
+  const { i18n } = useDocusaurusContext();
+  const suffix = i18n.currentLocale === "en" ? "en" : "zh";
+  const src = useBaseUrl(`/img/report/report_${suffix}.jpg`);
   return (
     <section className={styles.section}>
+      <div className={`container ${styles.split} ${styles.splitReverse}`}>
+        <div className={styles.splitText}>
+          <div className={styles.featureIcon}>
+            <HeartHandshake size={26} strokeWidth={1.75} aria-hidden />
+          </div>
+          <Heading as="h2">
+            <Translate id="home.report.title">練完傳給家人，報個平安</Translate>
+          </Heading>
+          <p>
+            <Translate id="home.report.body">
+              每次練完，App 會自動做好一張今日成果圖卡：練了哪些動作、每組做了幾下、這週練了幾天，學會新技能還會特別標出來。按一下「分享」，就能傳到 LINE 家族群組，讓家人知道你今天有動。
+            </Translate>
+          </p>
+          <p className={styles.reportNote}>
+            <Translate id="home.report.note">
+              App 本身不連網，也不會自動傳送。要不要分享、傳給誰，都由你決定。
+            </Translate>
+          </p>
+        </div>
+        <div className={styles.splitVisual}>
+          <img
+            className={styles.cardGif}
+            src={src}
+            width={720}
+            height={900}
+            loading="lazy"
+            alt={translate({
+              id: "home.report.alt",
+              message:
+                "今日成果圖卡：柴犬示範今天的三個動作，寫著練了 3 個動作、12 分鐘、本週練了 3 天，以及剛精通的新技能",
+            })}
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Privacy(): ReactNode {
+  return (
+    <section className={`${styles.section} ${styles.sectionTinted}`}>
       <div className={`container ${styles.privacy}`}>
         <div className={styles.featureIcon}>
           <Lock size={26} strokeWidth={1.75} aria-hidden />
@@ -389,7 +434,7 @@ function Privacy(): ReactNode {
 
 function Download(): ReactNode {
   return (
-    <section className={`${styles.section} ${styles.sectionTinted} ${styles.download}`}>
+    <section className={`${styles.section} ${styles.download}`}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
           <Translate id="home.download.title">今天就踏出第一小步</Translate>
@@ -421,6 +466,7 @@ export default function Home(): ReactNode {
         <Features />
         <Screens />
         <ShareCards />
+        <FamilyReport />
         <Privacy />
         <Download />
       </main>
