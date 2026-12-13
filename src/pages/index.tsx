@@ -107,7 +107,7 @@ function Hero(): ReactNode {
           </Heading>
           <p className={styles.heroTagline}>
             <Translate id="home.hero.tagline">
-              每天 5 分鐘，從一個小動作開始。
+              5 分鐘、不流汗、辦公室就能做的微運動
             </Translate>
           </p>
           <p className={styles.heroLead}>
@@ -292,7 +292,7 @@ function Audience(): ReactNode {
       body: translate({
         id: "home.audience.desk.body",
         message:
-          "整天坐著、肩頸僵硬？辦公室模式幾分鐘就做完，久坐提醒在上班時間叫你起來動一動；肩頸體態和伸展技能樹，把姿勢和活動度慢慢找回來。",
+          "5 分鐘、不流汗、辦公室就能做。整天坐著、肩頸僵硬？辦公室模式幾分鐘就做完，久坐提醒在上班時間叫你起來動一動；肩頸體態和伸展技能樹，把姿勢和活動度慢慢找回來。",
       }),
     },
     {
