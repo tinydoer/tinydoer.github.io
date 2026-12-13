@@ -12,7 +12,7 @@
     "message": "Tiny steps, real practice"
   },
   "home.hero.tagline": {
-    "message": "5-minute, no-sweat micro-workouts you can do at the office"
+    "message": "5-minute, no-sweat micro-workouts, office or home"
   },
   "home.hero.lead": {
     "message": "A home and office micro-workout app for everyone. Sitting all day and never built an exercise habit? {trees} skill trees and {skills} skills start with moves you can already do, like wall push-ups, and build strength, mobility and the habit itself. No gym needed: train at home or at the office."
@@ -426,7 +426,7 @@
     "message": "Settings"
   },
   "home.hero.characters": {
-    "message": "Director Cat, Chief Shiba and 3 more animal coworkers train with you"
+    "message": "Animal coworkers train with you"
   },
   "home.feature.balance.title": {
     "message": "Balance training for steadier feet"
@@ -525,7 +525,7 @@
     "message": "Desk workers"
   },
   "home.audience.desk.body": {
-    "message": "Five minutes, no sweat, right at your desk. Stiff neck and shoulders from sitting all day? Office mode takes minutes, and sitting reminders nudge you to move during work hours. The posture and stretch trees bring back your posture and mobility."
+    "message": "Five minutes, no sweat, at the office or at home. Stiff neck and shoulders from sitting all day? Office mode takes minutes, and sitting reminders nudge you to move during work hours. The posture and stretch trees bring back your posture and mobility."
   },
   "home.audience.starter.title": {
     "message": "Meaning to start, never starting"
@@ -562,5 +562,8 @@
   },
   "home.feature.stretch.body": {
     "message": "Start with neck and chest stretches and build up to a hip flexor stretch and downward dog, loosening up a day of sitting."
+  },
+  "home.hero.question": {
+    "message": "Stiff neck and shoulders from sitting at work?"
   }
 }

@@ -36,6 +36,10 @@
   margin-top: 0.4rem;
 }
 
+.heroQuestion {
+  display: block;
+}
+
 .heroTagline {
   font-size: 1.35rem;
   font-weight: 700;

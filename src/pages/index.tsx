@@ -106,8 +106,11 @@ function Hero(): ReactNode {
             </span>
           </Heading>
           <p className={styles.heroTagline}>
+            <span className={styles.heroQuestion}>
+              <Translate id="home.hero.question">上班坐太久導致肩頸僵硬？</Translate>
+            </span>{" "}
             <Translate id="home.hero.tagline">
-              5 分鐘、不流汗、辦公室就能做的微運動
+              5 分鐘、不流汗、辦公室和居家就能做的微運動
             </Translate>
           </p>
           <p className={styles.heroLead}>
@@ -292,7 +295,7 @@ function Audience(): ReactNode {
       body: translate({
         id: "home.audience.desk.body",
         message:
-          "5 分鐘、不流汗、辦公室就能做。整天坐著、肩頸僵硬？辦公室模式幾分鐘就做完，久坐提醒在上班時間叫你起來動一動；肩頸體態和伸展技能樹，把姿勢和活動度慢慢找回來。",
+          "5 分鐘、不流汗、辦公室和居家就能做。整天坐著、肩頸僵硬？辦公室模式幾分鐘就做完，久坐提醒在上班時間叫你起來動一動；肩頸體態和伸展技能樹，把姿勢和活動度慢慢找回來。",
       }),
     },
     {
