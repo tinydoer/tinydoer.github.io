@@ -12,10 +12,10 @@
     "message": "Tiny steps, real practice"
   },
   "home.hero.tagline": {
-    "message": "Five minutes a day, one skill at a time."
+    "message": "Five minutes a day, starting with one tiny move."
   },
   "home.hero.lead": {
-    "message": "TinyDoer turns bodyweight and resistance-band training into skill trees. {trees} trees and {skills} skills, starting from wall push-ups. Hit your target twice in a row to unlock the next step. No gym, no long sessions."
+    "message": "A home micro-workout app for everyone. Sitting all day and never built an exercise habit? {trees} skill trees and {skills} skills start with moves you can already do, like wall push-ups, and build strength, mobility and the habit itself. No gym needed: train at home or at the office."
   },
   "home.feature.tree.title": {
     "message": "Six skill trees"
@@ -72,7 +72,7 @@
     "message": "Share exercise cards with family"
   },
   "home.share.body": {
-    "message": "Turn any exercise into an image or an animated GIF and send it on LINE or any messenger. Friends see right away how to do it and what it works. Switch the demo character to a cute animal and the card changes too."
+    "message": "Turn any exercise into an image or an animated GIF and share it on social media or any messaging app. Friends see right away how to do it and what it works. Switch the demo character to a cute animal and the card changes too."
   },
   "home.privacy.title": {
     "message": "Your records stay on your phone"
@@ -468,7 +468,7 @@
     "message": "Five cute animals to train with"
   },
   "home.characters.body": {
-    "message": "Every exercise demo can be played by a cat, bear, shiba, rabbit, or a Formosan black bear with the white V on its chest. They share a person's proportions, so every joint angle stays easy to read, and the cards and GIFs you share on LINE switch too, which makes them more fun to send to family and friends."
+    "message": "Every exercise demo can be played by a cat, bear, shiba, rabbit, or a Formosan black bear with the white V on its chest. They share a person's proportions, so every joint angle stays easy to read, and the cards and GIFs you share on social media or messaging apps switch too, which makes them more fun to send to family and friends."
   },
   "home.characters.alt": {
     "message": "All six demo characters, a person, cat, bear, shiba, rabbit and Formosan black bear, doing a squat together"
@@ -522,15 +522,42 @@
     "message": "The very first page of the app lets you choose a character to train with, right next to the easy mode switch. Change your mind any time in Settings."
   },
   "home.report.title": {
-    "message": "Finish, then let your family know"
+    "message": "Finish, then share it with family and friends"
   },
   "home.report.body": {
-    "message": "Every time you finish, the app makes a progress card for today: the exercises you did, the reps in each set, how many days you've trained this week, with any newly mastered skill highlighted. Tap Share to send it to the family group chat on LINE or any messenger, so they know you moved today."
+    "message": "Every time you finish, the app makes a progress card for today: the exercises you did, the reps in each set, how many days you've trained this week, with any newly mastered skill highlighted. Tap Share to send it to family and friends, so they know you moved today."
   },
   "home.report.note": {
     "message": "The app never goes online and never sends anything on its own. Whether to share, and with whom, is up to you."
   },
   "home.report.alt": {
     "message": "Today's progress card: a shiba demonstrating today's three exercises, with 3 exercises, 12 min, 3 days this week, and a newly mastered skill"
+  },
+  "home.audience.desk.title": {
+    "message": "Desk workers"
+  },
+  "home.audience.desk.body": {
+    "message": "Sitting all day with a stiff neck and shoulders? Five minutes a day, at home or at the office. The posture tree starts with a chin tuck and slowly brings your posture back."
+  },
+  "home.audience.starter.title": {
+    "message": "Meaning to start, never starting"
+  },
+  "home.audience.starter.body": {
+    "message": "No gym and no long sessions. Begin with a move you can already do, hit your target twice to unlock the next step, and build the habit bit by bit."
+  },
+  "home.audience.mature.title": {
+    "message": "Mature adults"
+  },
+  "home.audience.mature.body": {
+    "message": "Easy mode brings bigger text, bigger buttons and slower demos. The balance tree starts with a chair-assisted single-leg stand to rebuild steady footing."
+  },
+  "home.audience.family.title": {
+    "message": "Children training with parents"
+  },
+  "home.audience.family.body": {
+    "message": "Send your parents an exercise card and train together. When they finish, they can share their progress card with you too."
+  },
+  "home.audience.title": {
+    "message": "For anyone ready to start moving"
   }
 }

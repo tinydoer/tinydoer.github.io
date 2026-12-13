@@ -9,6 +9,7 @@ import {
   ALargeSmall,
   BarChart3,
   Bell,
+  Briefcase,
   CalendarCheck,
   Footprints,
   GitBranch,
@@ -20,6 +21,8 @@ import {
   PlayCircle,
   Share2,
   Smartphone,
+  Sprout,
+  Users,
 } from "lucide-react";
 import { CONTENT_STATS, STORE_LINKS } from "@site/src/data/product";
 import HeroDemo from "@site/src/components/HeroDemo";
@@ -105,7 +108,7 @@ function Hero(): ReactNode {
           </Heading>
           <p className={styles.heroTagline}>
             <Translate id="home.hero.tagline">
-              每天 5 分鐘，一個技能一個技能練起來。
+              每天 5 分鐘，從一個小動作開始。
             </Translate>
           </p>
           <p className={styles.heroLead}>
@@ -117,7 +120,7 @@ function Hero(): ReactNode {
               }}
             >
               {
-                "把徒手與彈力繩訓練變成技能樹。{trees} 棵樹、{skills} 個技能，從牆壁伏地挺身開始，連續兩次達標就解鎖下一階。不用上健身房，也不用一次練很久。"
+                "全民居家微運動養成 App。整天坐著、一直沒養成運動習慣？{trees} 棵技能樹、{skills} 個技能，從牆壁伏地挺身這種做得到的小動作開始，逐步建立肌力、活動力與運動習慣。不用上健身房，在家或辦公室就能練。"
               }
             </Translate>
           </p>
@@ -276,6 +279,72 @@ function Screens(): ReactNode {
   );
 }
 
+function Audience(): ReactNode {
+  // 依市場優先順序：久坐上班族 → 沒有運動習慣的成年人 → 熟齡族群 → 陪爸媽運動的子女。
+  const groups: Feature[] = [
+    {
+      icon: <Briefcase size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.audience.desk.title", message: "久坐上班族" }),
+      body: translate({
+        id: "home.audience.desk.body",
+        message:
+          "整天坐著、肩頸僵硬？每天 5 分鐘，在家或辦公室就能練；肩頸體態技能樹從收下巴開始，把姿勢慢慢找回來。",
+      }),
+    },
+    {
+      icon: <Sprout size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({
+        id: "home.audience.starter.title",
+        message: "想開始運動卻一直沒開始",
+      }),
+      body: translate({
+        id: "home.audience.starter.body",
+        message:
+          "不用上健身房、不用一次練很久。從做得到的小動作開始，連續兩次達標就解鎖下一階，一點一點養成習慣。",
+      }),
+    },
+    {
+      icon: <ALargeSmall size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.audience.mature.title", message: "熟齡族群" }),
+      body: translate({
+        id: "home.audience.mature.body",
+        message:
+          "長輩模式字大、按鈕大、示範放慢；平衡技能樹從扶椅單腳站開始，把站穩的能力練回來。",
+      }),
+    },
+    {
+      icon: <Users size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({
+        id: "home.audience.family.title",
+        message: "想陪爸媽運動的子女",
+      }),
+      body: translate({
+        id: "home.audience.family.body",
+        message:
+          "傳一張動作圖卡給爸媽，邀他們一起練；爸媽練完，也能把今日成果圖卡分享給你。",
+      }),
+    },
+  ];
+  return (
+    <section className={`${styles.section} ${styles.sectionTinted}`}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          <Translate id="home.audience.title">適合每一個想開始動的人</Translate>
+        </Heading>
+        <div className={styles.audienceGrid}>
+          {groups.map((g) => (
+            <div key={g.title} className={styles.feature}>
+              <div className={styles.featureIcon}>{g.icon}</div>
+              <Heading as="h3">{g.title}</Heading>
+              <p>{g.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Characters(): ReactNode {
   const onboarding = useScreen("onboarding");
   const names = [
@@ -298,7 +367,7 @@ function Characters(): ReactNode {
           </Heading>
           <p>
             <Translate id="home.characters.body">
-              每個動作的示範角色，都可以換成貓、熊、柴犬、兔子，還有胸前掛著白色 V 字的台灣黑熊。牠們的身體比例和人一樣，關節角度看得一清二楚；分享到 LINE 的動作圖卡和 GIF 也會跟著換，傳給家人朋友更有趣。
+              每個動作的示範角色，都可以換成貓、熊、柴犬、兔子，還有胸前掛著白色 V 字的台灣黑熊。牠們的身體比例和人一樣，關節角度看得一清二楚；分享到社群或通訊軟體的動作圖卡和 GIF 也會跟著換，傳給家人朋友更有趣。
             </Translate>
           </p>
         </div>
@@ -359,7 +428,7 @@ function ShareCards(): ReactNode {
           </Heading>
           <p>
             <Translate id="home.share.body">
-              把任何一個動作做成圖卡或會動的 GIF，用 LINE 傳給家人朋友。對方一看就知道怎麼做、練到哪裡。示範角色換成可愛動物，圖卡也跟著換。
+              把任何一個動作做成圖卡或會動的 GIF，分享到社群或通訊軟體，傳給家人朋友。對方一看就知道怎麼做、練到哪裡。示範角色換成可愛動物，圖卡也跟著換。
             </Translate>
           </p>
         </div>
@@ -380,11 +449,11 @@ function FamilyReport(): ReactNode {
             <HeartHandshake size={26} strokeWidth={1.75} aria-hidden />
           </div>
           <Heading as="h2">
-            <Translate id="home.report.title">練完傳給家人，報個平安</Translate>
+            <Translate id="home.report.title">練完分享給家人朋友</Translate>
           </Heading>
           <p>
             <Translate id="home.report.body">
-              每次練完，App 會自動做好一張今日成果圖卡：練了哪些動作、每組做了幾下、這週練了幾天，學會新技能還會特別標出來。按一下「分享」，就能傳到 LINE 家族群組，讓家人知道你今天有動。
+              每次練完，App 會自動做好一張今日成果圖卡：練了哪些動作、每組做了幾下、這週練了幾天，學會新技能還會特別標出來。按一下「分享」，就能傳給家人朋友，讓他們知道你今天有動。
             </Translate>
           </p>
           <p className={styles.reportNote}>
@@ -462,6 +531,7 @@ export default function Home(): ReactNode {
     <Layout title={siteConfig.tagline} description={siteConfig.tagline}>
       <Hero />
       <main>
+        <Audience />
         <Characters />
         <Features />
         <Screens />

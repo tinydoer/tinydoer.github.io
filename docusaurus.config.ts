@@ -7,11 +7,11 @@ import type * as Preset from "@docusaurus/preset-classic";
 const SITE_META: Record<string, { title: string; tagline: string }> = {
   "zh-TW": {
     title: "TinyDoer 微小實踐",
-    tagline: "每天一小步的徒手與彈力繩訓練",
+    tagline: "每天 5 分鐘的居家微運動",
   },
   en: {
     title: "TinyDoer",
-    tagline: "Bodyweight and band training, one tiny step a day",
+    tagline: "5-minute home micro-workouts, one tiny move at a time",
   },
 };
 const currentLocale = process.env.DOCUSAURUS_CURRENT_LOCALE ?? "zh-TW";

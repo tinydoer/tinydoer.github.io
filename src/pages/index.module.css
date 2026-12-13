@@ -151,6 +151,12 @@
   gap: 1.5rem;
 }
 
+.audienceGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
 .feature {
   background: #fff;
   border: 1px solid #e3ebe9;
@@ -370,7 +376,8 @@
     font-size: 2.6rem;
   }
 
-  .featureGrid {
+  .featureGrid,
+  .audienceGrid {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -380,7 +387,8 @@
 }
 
 @media (max-width: 600px) {
-  .featureGrid {
+  .featureGrid,
+  .audienceGrid {
     grid-template-columns: 1fr;
   }
 }

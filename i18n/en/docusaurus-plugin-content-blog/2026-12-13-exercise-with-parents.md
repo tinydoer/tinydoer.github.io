@@ -51,9 +51,9 @@ Older adults often have steady routines, which is ideal for building habits. Pic
 
 TinyDoer's streaks, calendar and "X skills mastered" are there to make exactly this kind of progress easy to see.
 
-## 6. Share on LINE and make exercise a family topic
+## 6. Share it and make exercise a family topic
 
-Send today's move to the family group chat, or share each other's progress. TinyDoer can turn any exercise into an **animated card** you can send straight to LINE, so your parents see right away how to do it.
+Send today's move to the family group chat, or share each other's progress. TinyDoer can turn any exercise into an **animated card** you can share straight to social media or a messaging app, so your parents see right away how to do it.
 
 ![An animated TinyDoer share card with the shiba doing a supported single-leg stand](/img/cards/shiba_en.gif)
 
