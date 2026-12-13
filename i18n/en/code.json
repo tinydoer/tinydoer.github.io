@@ -559,5 +559,8 @@
   },
   "home.audience.title": {
     "message": "For anyone ready to start moving"
+  },
+  "contact.link": {
+    "message": "email us"
   }
 }

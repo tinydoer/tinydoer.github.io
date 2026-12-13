@@ -6,8 +6,12 @@ export const STORE_LINKS = {
   googlePlay: "",
 };
 
-/** 支援頁與隱私權政策顯示的聯絡信箱。 */
-export const CONTACT_EMAIL = "";
+/**
+ * 支援頁與隱私權政策「歡迎來信」連結的信箱。
+ * 頁面上不顯示信箱文字，只放連結；拆開寫，靜態 HTML 裡也不會出現完整信箱，
+ * 減少被爬蟲收集去寄垃圾信。
+ */
+export const CONTACT_EMAIL = ["tinydoer.com", "gmail.com"].join("@");
 
 /** 與 App 內容一致（tinydoer-mobile/lib/features/skill_tree/data/）。 */
 export const CONTENT_STATS = {

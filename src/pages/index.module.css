@@ -7,8 +7,10 @@
 
 .heroInner {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 3rem;
+  /* 文字欄限制寬度、手機欄只佔自己的寬度，整組置中，兩邊才不會離太遠。 */
+  grid-template-columns: minmax(0, 580px) auto;
+  justify-content: center;
+  gap: 3.5rem;
   align-items: center;
 }
 
@@ -70,6 +72,7 @@
 .heroVisual {
   display: flex;
   justify-content: center;
+  min-width: 0;
 }
 
 .phone {
@@ -369,7 +372,12 @@
 @media (max-width: 996px) {
   .heroInner,
   .split {
-    grid-template-columns: 1fr;
+    /* minmax(0, 1fr)：窄螢幕上欄寬不會被內容撐得比畫面還寬。 */
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heroInner {
+    gap: 2.5rem;
   }
 
   .heroTitle {
