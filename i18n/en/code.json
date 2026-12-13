@@ -21,7 +21,7 @@
     "message": "Seven skill trees"
   },
   "home.feature.tree.body": {
-    "message": "Push, pull, legs, core, posture, balance, and stretch & mobility, each starting from the easiest step and building up to archer push-ups, pull-ups, single-leg squats and downward dog."
+    "message": "Push, pull, legs, core, posture, balance, and stretch & mobility, with just your body or one band. Each starts from the easiest step and unlocks the next after two sessions on target."
   },
   "home.feature.demo.title": {
     "message": "Illustrated demos"
@@ -33,13 +33,7 @@
     "message": "Today's plan, ready"
   },
   "home.feature.plan.body": {
-    "message": "Your plan fits your time, equipment and goal, and adjusts when it feels too easy or too hard. Short on time? Tiny mode lets one exercise count. At the office? Office mode gives you 3 moves to do standing or seated, no sweat."
-  },
-  "home.feature.band.title": {
-    "message": "Any band works"
-  },
-  "home.feature.band.body": {
-    "message": "Enter your bands' colours and resistance, and TinyDoer maps them to levels, whatever the brand."
+    "message": "Your plan fits your time, equipment and goal, and adjusts when it feels too easy or too hard. Short on time? Tiny mode lets one exercise count."
   },
   "home.feature.stats.title": {
     "message": "See your progress"
@@ -446,12 +440,6 @@
   "home.feature.easy.body": {
     "message": "One switch for larger text, bigger buttons and slower demos. It's offered the first time the app opens, so parents can use it on their own."
   },
-  "home.feature.theme.title": {
-    "message": "Light or dark"
-  },
-  "home.feature.theme.body": {
-    "message": "Follow your phone's setting, or always use light or dark. Dark is easier on the eyes for evening workouts."
-  },
   "home.characters.human": {
     "message": "Person"
   },
@@ -537,7 +525,7 @@
     "message": "Desk workers"
   },
   "home.audience.desk.body": {
-    "message": "Sitting all day with a stiff neck and shoulders? Five minutes a day, at home or at the office. The posture tree starts with a chin tuck and slowly brings your posture back."
+    "message": "Stiff neck and shoulders from sitting all day? Office mode takes minutes, and sitting reminders nudge you to move during work hours. The posture and stretch trees bring back your posture and mobility."
   },
   "home.audience.starter.title": {
     "message": "Meaning to start, never starting"
@@ -562,5 +550,17 @@
   },
   "contact.link": {
     "message": "email us"
+  },
+  "home.feature.office.title": {
+    "message": "Office mode"
+  },
+  "home.feature.office.body": {
+    "message": "One tap at your desk gives you 3 moves to do standing or seated, one set each. Done in minutes, no sweat."
+  },
+  "home.feature.stretch.title": {
+    "message": "Stretch & mobility"
+  },
+  "home.feature.stretch.body": {
+    "message": "Start with neck and chest stretches and build up to a hip flexor stretch and downward dog, loosening up a day of sitting."
   }
 }

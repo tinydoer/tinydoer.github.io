@@ -117,8 +117,6 @@ const config: Config = {
       items: [
         { to: "/#features", label: "功能", position: "left" },
         { to: "/blog", label: "文章", position: "left" },
-        { to: "/support", label: "支援", position: "left" },
-        { to: "/privacy", label: "隱私權", position: "left" },
         { type: "localeDropdown", position: "right" },
         {
           to: "/#download",

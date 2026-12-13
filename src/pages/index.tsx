@@ -11,11 +11,10 @@ import {
   Bell,
   Briefcase,
   CalendarCheck,
-  Footprints,
   GitBranch,
   HeartHandshake,
+  Leaf,
   Lock,
-  Moon,
   PawPrint,
   PersonStanding,
   PlayCircle,
@@ -145,14 +144,52 @@ function Hero(): ReactNode {
 type Feature = { icon: ReactNode; title: string; body: string };
 
 function Features(): ReactNode {
+  // 依市場優先順序：先講上班族用得到的（辦公室模式、伸展、久坐提醒），
+  // 再講養成習慣的核心（技能樹、課表、圖解），最後是熟齡族群（平衡、長輩模式）。
   const features: Feature[] = [
+    {
+      icon: <Briefcase size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.office.title", message: "辦公室模式" }),
+      body: translate({
+        id: "home.feature.office.body",
+        message:
+          "在座位旁按一下，挑 3 個站著或坐著就能做的動作，每個一組，幾分鐘就好，不會流汗。",
+      }),
+    },
+    {
+      icon: <Leaf size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.stretch.title", message: "伸展與活動度" }),
+      body: translate({
+        id: "home.feature.stretch.body",
+        message:
+          "從頸部側伸展、背後擴胸開始，到站姿髖屈肌伸展和下犬式，把坐了一整天的僵硬慢慢打開。",
+      }),
+    },
+    {
+      icon: <Bell size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.reminder.title", message: "每日提醒與久坐提醒" }),
+      body: translate({
+        id: "home.feature.reminder.body",
+        message:
+          "在你選的時間提醒你練習，當天已經練過就不吵你。上班日還可以每 45、60 或 90 分鐘提醒你起來動一下，週末和下班後不提醒。",
+      }),
+    },
     {
       icon: <GitBranch size={26} strokeWidth={1.75} aria-hidden />,
       title: translate({ id: "home.feature.tree.title", message: "七棵技能樹" }),
       body: translate({
         id: "home.feature.tree.body",
         message:
-          "推、拉、腿、核心、肩頸體態、平衡、伸展與活動度，各自從最簡單的一步開始，一路練到弓箭手伏地挺身、引體向上、單腳蹲和下犬式。",
+          "推、拉、腿、核心、肩頸體態、平衡、伸展與活動度，徒手或一條彈力繩就能練。各自從最簡單的一步開始，連續兩次達標就解鎖下一階。",
+      }),
+    },
+    {
+      icon: <CalendarCheck size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.plan.title", message: "今日課表自動排好" }),
+      body: translate({
+        id: "home.feature.plan.body",
+        message:
+          "依你的時間、器材和目標排好今天的動作，太簡單或太難會自動調整。沒時間就用 Tiny 模式只做一個。",
       }),
     },
     {
@@ -162,6 +199,14 @@ function Features(): ReactNode {
         id: "home.feature.demo.body",
         message:
           "每個動作都有會動的圖解，標出練到的部位與動作重點。示範角色可以選人，也可以換成貓、熊、柴犬、兔子或台灣黑熊。",
+      }),
+    },
+    {
+      icon: <BarChart3 size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.stats.title", message: "進步看得見" }),
+      body: translate({
+        id: "home.feature.stats.body",
+        message: "連續天數、每週訓練天數、月曆、各部位平衡與個人最佳，一點一點累積。",
       }),
     },
     {
@@ -180,47 +225,6 @@ function Features(): ReactNode {
         id: "home.feature.easy.body",
         message:
           "一鍵把字放大、按鈕加大，動作示範也放慢。第一次打開 App 就能開啟，爸媽自己用也看得清楚。",
-      }),
-    },
-    {
-      icon: <CalendarCheck size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.plan.title", message: "今日課表自動排好" }),
-      body: translate({
-        id: "home.feature.plan.body",
-        message:
-          "依你的時間、器材和目標排好今天的動作，太簡單或太難會自動調整。沒時間就用 Tiny 模式只做一個；在辦公室就用辦公室模式，站著或坐著做 3 個動作，不會流汗。",
-      }),
-    },
-    {
-      icon: <Footprints size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.band.title", message: "任何彈力繩都能用" }),
-      body: translate({
-        id: "home.feature.band.body",
-        message: "輸入彈力繩的顏色與阻力，換算成強度等級，不管哪個牌子都對得上。",
-      }),
-    },
-    {
-      icon: <BarChart3 size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.stats.title", message: "進步看得見" }),
-      body: translate({
-        id: "home.feature.stats.body",
-        message: "連續天數、每週訓練天數、月曆、各部位平衡與個人最佳，一點一點累積。",
-      }),
-    },
-    {
-      icon: <Bell size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.reminder.title", message: "每日提醒與久坐提醒" }),
-      body: translate({
-        id: "home.feature.reminder.body",
-        message: "在你選的時間提醒你練習，當天已經練過就不吵你。上班日還可以每 45、60 或 90 分鐘提醒你起來動一下，週末和下班後不提醒。",
-      }),
-    },
-    {
-      icon: <Moon size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.theme.title", message: "淺色、深色都好看" }),
-      body: translate({
-        id: "home.feature.theme.body",
-        message: "外觀可以跟隨手機，或固定用淺色、深色。晚上練習時，深色比較不刺眼。",
       }),
     },
   ];
@@ -288,7 +292,7 @@ function Audience(): ReactNode {
       body: translate({
         id: "home.audience.desk.body",
         message:
-          "整天坐著、肩頸僵硬？每天 5 分鐘，在家或辦公室就能練；肩頸體態技能樹從收下巴開始，把姿勢慢慢找回來。",
+          "整天坐著、肩頸僵硬？辦公室模式幾分鐘就做完，久坐提醒在上班時間叫你起來動一動；肩頸體態和伸展技能樹，把姿勢和活動度慢慢找回來。",
       }),
     },
     {
