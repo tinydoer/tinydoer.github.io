@@ -47,7 +47,7 @@ Pulling is the hardest to train at home, since bodyweight pulls almost always ne
 
 *Band row: anchor the band in a door, pull back and squeeze your shoulder blades together.*
 
-TinyDoer's six skill trees follow these directions, including the balance training WHO specifically recommends for people 65 and over. Today's plan tries to keep them balanced, and the Records tab shows your balance across body areas so you can spot what you're skipping.
+TinyDoer's seven skill trees follow these directions, including the balance training WHO specifically recommends for people 65 and over. Today's plan tries to keep them balanced, and the Records tab shows your balance across body areas so you can spot what you're skipping.
 
 ## A simple week
 

@@ -15,7 +15,7 @@ export const CONTACT_EMAIL = ["tinydoer.com", "gmail.com"].join("@");
 
 /** 與 App 內容一致（tinydoer-mobile/lib/features/skill_tree/data/）。 */
 export const CONTENT_STATS = {
-  trees: 6,
-  skills: 41,
-  exercises: 38,
+  trees: 7,
+  skills: 48,
+  exercises: 45,
 };

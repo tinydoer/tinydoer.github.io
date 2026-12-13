@@ -18,10 +18,10 @@
     "message": "A home micro-workout app for everyone. Sitting all day and never built an exercise habit? {trees} skill trees and {skills} skills start with moves you can already do, like wall push-ups, and build strength, mobility and the habit itself. No gym needed: train at home or at the office."
   },
   "home.feature.tree.title": {
-    "message": "Six skill trees"
+    "message": "Seven skill trees"
   },
   "home.feature.tree.body": {
-    "message": "Push, pull, legs, core, posture and balance, each starting from the easiest step and building up to archer push-ups, pull-ups and single-leg squats."
+    "message": "Push, pull, legs, core, posture, balance, and stretch & mobility, each starting from the easiest step and building up to archer push-ups, pull-ups, single-leg squats and downward dog."
   },
   "home.feature.demo.title": {
     "message": "Illustrated demos"
@@ -33,7 +33,7 @@
     "message": "Today's plan, ready"
   },
   "home.feature.plan.body": {
-    "message": "Your plan fits your time, equipment and goal, and adjusts when it feels too easy or too hard. Short on time? Tiny mode lets one exercise count."
+    "message": "Your plan fits your time, equipment and goal, and adjusts when it feels too easy or too hard. Short on time? Tiny mode lets one exercise count. At the office? Office mode gives you 3 moves to do standing or seated, no sweat."
   },
   "home.feature.band.title": {
     "message": "Any band works"
@@ -48,10 +48,10 @@
     "message": "Streaks, weekly training days, a calendar, balance across body areas and personal bests add up little by little."
   },
   "home.feature.reminder.title": {
-    "message": "Gentle daily reminders"
+    "message": "Daily and sitting reminders"
   },
   "home.feature.reminder.body": {
-    "message": "A nudge at the time you choose, and silence on days you've already trained."
+    "message": "A nudge at the time you choose, and silence on days you've already trained. On workdays you can also get a reminder to stand up and move every 45, 60 or 90 minutes, never on weekends or after work."
   },
   "home.features.title": {
     "message": "Every tiny step counts"

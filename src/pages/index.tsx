@@ -148,11 +148,11 @@ function Features(): ReactNode {
   const features: Feature[] = [
     {
       icon: <GitBranch size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.tree.title", message: "六棵技能樹" }),
+      title: translate({ id: "home.feature.tree.title", message: "七棵技能樹" }),
       body: translate({
         id: "home.feature.tree.body",
         message:
-          "推、拉、腿、核心、肩頸體態、平衡，各自從最簡單的一步開始，一路練到弓箭手伏地挺身、引體向上和單腳蹲。",
+          "推、拉、腿、核心、肩頸體態、平衡、伸展與活動度，各自從最簡單的一步開始，一路練到弓箭手伏地挺身、引體向上、單腳蹲和下犬式。",
       }),
     },
     {
@@ -188,7 +188,7 @@ function Features(): ReactNode {
       body: translate({
         id: "home.feature.plan.body",
         message:
-          "依你的時間、器材和目標排好今天的動作，太簡單或太難會自動調整。沒時間就用 Tiny 模式只做一個。",
+          "依你的時間、器材和目標排好今天的動作，太簡單或太難會自動調整。沒時間就用 Tiny 模式只做一個；在辦公室就用辦公室模式，站著或坐著做 3 個動作，不會流汗。",
       }),
     },
     {
@@ -209,10 +209,10 @@ function Features(): ReactNode {
     },
     {
       icon: <Bell size={26} strokeWidth={1.75} aria-hidden />,
-      title: translate({ id: "home.feature.reminder.title", message: "貼心的每日提醒" }),
+      title: translate({ id: "home.feature.reminder.title", message: "每日提醒與久坐提醒" }),
       body: translate({
         id: "home.feature.reminder.body",
-        message: "在你選的時間提醒你練習；當天已經練過，就不會再吵你。",
+        message: "在你選的時間提醒你練習，當天已經練過就不吵你。上班日還可以每 45、60 或 90 分鐘提醒你起來動一下，週末和下班後不提醒。",
       }),
     },
     {
