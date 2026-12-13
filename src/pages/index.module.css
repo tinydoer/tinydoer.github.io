@@ -1,0 +1,376 @@
+/* 首頁。品牌色見 src/css/custom.css。 */
+
+.hero {
+  background: linear-gradient(180deg, var(--td-teal-wash) 0%, #fff 100%);
+  padding: 4rem 0 3rem;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.heroIcon {
+  border-radius: 22%;
+  box-shadow: 0 8px 24px rgba(15, 94, 85, 0.25);
+  margin-bottom: 1.5rem;
+}
+
+.heroTitle {
+  font-size: 3.2rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.heroLocalName {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--td-muted);
+  letter-spacing: 0.05em;
+  margin-top: 0.4rem;
+}
+
+.heroTagline {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--td-teal-deep);
+  margin-bottom: 0.75rem;
+}
+
+.heroLead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--td-ink-soft);
+  max-width: 34rem;
+}
+
+.heroPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: #fff4e8;
+  color: #9a4f12;
+  font-weight: 600;
+  border: 1px solid #f6d7b5;
+}
+
+.heroPill:hover {
+  color: #7a3d0c;
+  text-decoration: none;
+  background: #ffecd6;
+}
+
+.heroVisual {
+  display: flex;
+  justify-content: center;
+}
+
+.phone {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 32px;
+  overflow: hidden;
+  border: 6px solid var(--td-ink);
+  box-shadow: 0 20px 48px rgba(20, 48, 44, 0.22);
+  background: #fff;
+}
+
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.storeButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.storeButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 12px;
+  background: var(--td-ink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.storeButton:hover {
+  color: #fff;
+  text-decoration: none;
+  background: var(--td-teal-deep);
+}
+
+.storeButton > span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.storeButton small {
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.storeButtonPending {
+  background: #fff;
+  color: var(--td-muted);
+  border: 1.5px dashed #b6c4c1;
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.sectionTinted {
+  background: var(--td-surface);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.feature {
+  background: #fff;
+  border: 1px solid #e3ebe9;
+  border-radius: 20px;
+  padding: 1.75rem;
+}
+
+.feature h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.feature p {
+  margin: 0;
+  color: var(--td-ink-soft);
+  line-height: 1.75;
+}
+
+.featureIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--td-teal-wash);
+  color: var(--td-teal-deep);
+}
+
+.screenRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  justify-items: center;
+}
+
+.screen {
+  margin: 0;
+  text-align: center;
+}
+
+.screen figcaption {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--td-teal-deep);
+}
+
+.split {
+  display: grid;
+  /* 左欄放圖卡，比文字欄寬一點，圖卡才看得清楚。 */
+  grid-template-columns: 1.25fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.splitVisual {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.splitVisual > * {
+  width: 100%;
+}
+
+.splitText h2 {
+  font-size: 1.8rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.splitText p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--td-ink-soft);
+}
+
+.cardGif {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(20, 48, 44, 0.16);
+}
+
+.centerIntro {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.centerIntro .featureIcon {
+  margin: 0 auto;
+}
+
+.centerIntro h2 {
+  font-size: 1.8rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.centerIntro p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--td-ink-soft);
+}
+
+/* 四個角色並排的 GIF；名字對齊每一格的中央。 */
+.characters {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e3ebe9;
+  border-radius: 24px;
+}
+
+.characters img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.characterNames {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: 0.95%;
+  margin-top: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--td-ink);
+}
+
+.pickFirst {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 820px;
+  margin: 3.5rem auto 0;
+}
+
+.pickFirst .phone {
+  flex: 0 0 240px;
+}
+
+.pickFirst h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.pickFirst p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--td-ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .pickFirst {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .pickFirst .phone {
+    flex-basis: auto;
+    max-width: 240px;
+  }
+}
+
+.privacy {
+  max-width: 44rem;
+  text-align: center;
+}
+
+.privacy h2 {
+  font-size: 1.8rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.privacy p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--td-ink-soft);
+}
+
+.download {
+  text-align: center;
+}
+
+.download .storeButtons {
+  justify-content: center;
+}
+
+.disclaimer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--td-muted);
+}
+
+@media (max-width: 996px) {
+  .heroInner,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .heroTitle {
+    font-size: 2.6rem;
+  }
+
+  .featureGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .screenRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+}

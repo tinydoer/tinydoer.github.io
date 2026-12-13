@@ -1,0 +1,429 @@
+import type { ReactNode } from "react";
+import Layout from "@theme/Layout";
+import Heading from "@theme/Heading";
+import useBaseUrl from "@docusaurus/useBaseUrl";
+import useBrokenLinks from "@docusaurus/useBrokenLinks";
+import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
+import Translate, { translate } from "@docusaurus/Translate";
+import {
+  ALargeSmall,
+  BarChart3,
+  Bell,
+  CalendarCheck,
+  Footprints,
+  GitBranch,
+  Lock,
+  Moon,
+  PawPrint,
+  PersonStanding,
+  PlayCircle,
+  Share2,
+  Smartphone,
+} from "lucide-react";
+import { CONTENT_STATS, STORE_LINKS } from "@site/src/data/product";
+import HeroDemo from "@site/src/components/HeroDemo";
+import CardCarousel from "@site/src/components/CardCarousel";
+
+import styles from "./index.module.css";
+
+function StoreButtons(): ReactNode {
+  const stores = [
+    { label: "App Store", href: STORE_LINKS.appStore },
+    { label: "Google Play", href: STORE_LINKS.googlePlay },
+  ];
+  return (
+    <div className={styles.storeButtons}>
+      {stores.map((s) =>
+        s.href ? (
+          <a
+            key={s.label}
+            href={s.href}
+            className={styles.storeButton}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Smartphone size={18} strokeWidth={1.75} aria-hidden />
+            <span>
+              <small>
+                <Translate id="home.store.download">下載</Translate>
+              </small>
+              {s.label}
+            </span>
+          </a>
+        ) : (
+          <span
+            key={s.label}
+            className={`${styles.storeButton} ${styles.storeButtonPending}`}
+          >
+            <Smartphone size={18} strokeWidth={1.75} aria-hidden />
+            <span>
+              <small>
+                <Translate id="home.store.comingSoon">即將上架</Translate>
+              </small>
+              {s.label}
+            </span>
+          </span>
+        ),
+      )}
+    </div>
+  );
+}
+
+/** 依語系挑 App 截圖（static/img/screens/<name>_zh.jpg 或 _en.jpg）。 */
+function useScreen(name: string): string {
+  const { i18n } = useDocusaurusContext();
+  const suffix = i18n.currentLocale === "en" ? "en" : "zh";
+  return useBaseUrl(`/img/screens/${name}_${suffix}.jpg`);
+}
+
+function Phone({ src, alt }: { src: string; alt: string }): ReactNode {
+  return (
+    <div className={styles.phone}>
+      <img src={src} alt={alt} loading="lazy" />
+    </div>
+  );
+}
+
+function Hero(): ReactNode {
+  return (
+    <header className={styles.hero}>
+      <div className={`container ${styles.heroInner}`}>
+        <div className={styles.heroText}>
+          <img
+            className={styles.heroIcon}
+            src={useBaseUrl("/img/app-icon.svg")}
+            alt=""
+            width={88}
+            height={88}
+          />
+          <Heading as="h1" className={styles.heroTitle}>
+            TinyDoer
+            <span className={styles.heroLocalName}>
+              <Translate id="home.hero.localName">微小實踐</Translate>
+            </span>
+          </Heading>
+          <p className={styles.heroTagline}>
+            <Translate id="home.hero.tagline">
+              每天 5 分鐘，一個技能一個技能練起來。
+            </Translate>
+          </p>
+          <p className={styles.heroLead}>
+            <Translate
+              id="home.hero.lead"
+              values={{
+                trees: CONTENT_STATS.trees,
+                skills: CONTENT_STATS.skills,
+              }}
+            >
+              {
+                "把徒手與彈力繩訓練變成技能樹。{trees} 棵樹、{skills} 個技能，從牆壁伏地挺身開始，連續兩次達標就解鎖下一階。不用上健身房，也不用一次練很久。"
+              }
+            </Translate>
+          </p>
+          <a className={styles.heroPill} href="#characters">
+            <PawPrint size={18} strokeWidth={2} aria-hidden />
+            <Translate id="home.hero.characters">
+              示範角色可以換成 5 種可愛動物
+            </Translate>
+          </a>
+          <div id="download">
+            <StoreButtons />
+          </div>
+        </div>
+        <div className={styles.heroVisual}>
+          <HeroDemo />
+        </div>
+      </div>
+    </header>
+  );
+}
+
+type Feature = { icon: ReactNode; title: string; body: string };
+
+function Features(): ReactNode {
+  const features: Feature[] = [
+    {
+      icon: <GitBranch size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.tree.title", message: "六棵技能樹" }),
+      body: translate({
+        id: "home.feature.tree.body",
+        message:
+          "推、拉、腿、核心、肩頸體態、平衡，各自從最簡單的一步開始，一路練到弓箭手伏地挺身、引體向上和單腳蹲。",
+      }),
+    },
+    {
+      icon: <PlayCircle size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.demo.title", message: "動作圖解示範" }),
+      body: translate({
+        id: "home.feature.demo.body",
+        message:
+          "每個動作都有會動的圖解，標出練到的部位與動作重點。示範角色可以選人，也可以換成貓、熊、柴犬、兔子或台灣黑熊。",
+      }),
+    },
+    {
+      icon: <PersonStanding size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.balance.title", message: "平衡訓練，站得更穩" }),
+      body: translate({
+        id: "home.feature.balance.body",
+        message:
+          "從扶著椅子單腳站開始，練到前後腳站、單腳站和腳跟對腳尖走。世界衛生組織建議 65 歲以上的人每週都要練平衡。",
+      }),
+    },
+    {
+      icon: <ALargeSmall size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.easy.title", message: "長輩模式" }),
+      body: translate({
+        id: "home.feature.easy.body",
+        message:
+          "一鍵把字放大、按鈕加大，動作示範也放慢。第一次打開 App 就能開啟，爸媽自己用也看得清楚。",
+      }),
+    },
+    {
+      icon: <CalendarCheck size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.plan.title", message: "今日課表自動排好" }),
+      body: translate({
+        id: "home.feature.plan.body",
+        message:
+          "依你的時間、器材和目標排好今天的動作，太簡單或太難會自動調整。沒時間就用 Tiny 模式只做一個。",
+      }),
+    },
+    {
+      icon: <Footprints size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.band.title", message: "任何彈力繩都能用" }),
+      body: translate({
+        id: "home.feature.band.body",
+        message: "輸入彈力繩的顏色與阻力，換算成強度等級，不管哪個牌子都對得上。",
+      }),
+    },
+    {
+      icon: <BarChart3 size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.stats.title", message: "進步看得見" }),
+      body: translate({
+        id: "home.feature.stats.body",
+        message: "連續天數、每週訓練天數、月曆、各部位平衡與個人最佳，一點一點累積。",
+      }),
+    },
+    {
+      icon: <Bell size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.reminder.title", message: "貼心的每日提醒" }),
+      body: translate({
+        id: "home.feature.reminder.body",
+        message: "在你選的時間提醒你練習；當天已經練過，就不會再吵你。",
+      }),
+    },
+    {
+      icon: <Moon size={26} strokeWidth={1.75} aria-hidden />,
+      title: translate({ id: "home.feature.theme.title", message: "淺色、深色都好看" }),
+      body: translate({
+        id: "home.feature.theme.body",
+        message: "外觀可以跟隨手機，或固定用淺色、深色。晚上練習時，深色比較不刺眼。",
+      }),
+    },
+  ];
+  return (
+    <section id="features" className={`${styles.section} ${styles.sectionTinted}`}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          <Translate id="home.features.title">小小的一步，也是進步</Translate>
+        </Heading>
+        <div className={styles.featureGrid}>
+          {features.map((f) => (
+            <div key={f.title} className={styles.feature}>
+              <div className={styles.featureIcon}>{f.icon}</div>
+              <Heading as="h3">{f.title}</Heading>
+              <p>{f.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Screens(): ReactNode {
+  const screens = [
+    {
+      name: "today",
+      caption: translate({ id: "home.screens.today", message: "今日課表" }),
+    },
+    {
+      name: "records_stats",
+      caption: translate({ id: "home.screens.stats", message: "訓練統計" }),
+    },
+    {
+      name: "records_calendar",
+      caption: translate({ id: "home.screens.calendar", message: "訓練月曆" }),
+    },
+  ];
+  const srcs = [useScreen("today"), useScreen("records_stats"), useScreen("records_calendar")];
+  return (
+    <section className={styles.section}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          <Translate id="home.screens.title">練了多少，一目了然</Translate>
+        </Heading>
+        <div className={styles.screenRow}>
+          {screens.map((s, i) => (
+            <figure key={s.name} className={styles.screen}>
+              <Phone src={srcs[i]} alt={s.caption} />
+              <figcaption>{s.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Characters(): ReactNode {
+  const onboarding = useScreen("onboarding");
+  const names = [
+    translate({ id: "home.characters.human", message: "人" }),
+    translate({ id: "home.characters.cat", message: "貓" }),
+    translate({ id: "home.characters.bear", message: "熊" }),
+    translate({ id: "home.characters.shiba", message: "柴犬" }),
+    translate({ id: "home.characters.rabbit", message: "兔子" }),
+    translate({ id: "home.characters.formosanBear", message: "台灣黑熊" }),
+  ];
+  return (
+    <section id="characters" className={styles.section}>
+      <div className="container">
+        <div className={styles.centerIntro}>
+          <div className={styles.featureIcon}>
+            <PawPrint size={26} strokeWidth={1.75} aria-hidden />
+          </div>
+          <Heading as="h2">
+            <Translate id="home.characters.title">5 種可愛動物，陪你一起練</Translate>
+          </Heading>
+          <p>
+            <Translate id="home.characters.body">
+              每個動作的示範角色，都可以換成貓、熊、柴犬、兔子，還有胸前掛著白色 V 字的台灣黑熊。牠們的身體比例和人一樣，關節角度看得一清二楚；分享到 LINE 的動作圖卡和 GIF 也會跟著換，傳給家人朋友更有趣。
+            </Translate>
+          </p>
+        </div>
+        <figure className={styles.characters}>
+          <img
+            src={useBaseUrl("/img/characters.gif")}
+            alt={translate({
+              id: "home.characters.alt",
+              message: "人、貓、熊、柴犬、兔子、台灣黑熊六個示範角色一起做深蹲",
+            })}
+            loading="lazy"
+            width={1260}
+            height={280}
+          />
+          <figcaption className={styles.characterNames}>
+            {names.map((n) => (
+              <span key={n}>{n}</span>
+            ))}
+          </figcaption>
+        </figure>
+        <div className={styles.pickFirst}>
+          <Phone
+            src={onboarding}
+            alt={translate({
+              id: "home.characters.onboardingAlt",
+              message: "App 新手引導第一頁：長輩模式開關與示範角色選單",
+            })}
+          />
+          <div>
+            <Heading as="h3">
+              <Translate id="home.characters.pickTitle">一打開 App 就能選</Translate>
+            </Heading>
+            <p>
+              <Translate id="home.characters.pickBody">
+                第一次打開 App 的第一頁，就能挑一個陪你練的角色，旁邊還有長輩模式的開關。之後想換，隨時到設定裡改。
+              </Translate>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ShareCards(): ReactNode {
+  return (
+    <section className={`${styles.section} ${styles.sectionTinted}`}>
+      <div className={`container ${styles.split}`}>
+        <div className={styles.splitVisual}>
+          <CardCarousel />
+        </div>
+        <div className={styles.splitText}>
+          <div className={styles.featureIcon}>
+            <Share2 size={26} strokeWidth={1.75} aria-hidden />
+          </div>
+          <Heading as="h2">
+            <Translate id="home.share.title">分享動作圖卡，邀家人一起練</Translate>
+          </Heading>
+          <p>
+            <Translate id="home.share.body">
+              把任何一個動作做成圖卡或會動的 GIF，用 LINE 傳給家人朋友。對方一看就知道怎麼做、練到哪裡。示範角色換成可愛動物，圖卡也跟著換。
+            </Translate>
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Privacy(): ReactNode {
+  return (
+    <section className={styles.section}>
+      <div className={`container ${styles.privacy}`}>
+        <div className={styles.featureIcon}>
+          <Lock size={26} strokeWidth={1.75} aria-hidden />
+        </div>
+        <Heading as="h2">
+          <Translate id="home.privacy.title">你的紀錄，只存在你的手機</Translate>
+        </Heading>
+        <p>
+          <Translate id="home.privacy.body">
+            不用註冊帳號，App 完全不連網，沒有廣告也沒有追蹤。所有訓練紀錄都只存在手機裡，換手機時用備份檔搬過去就好。
+          </Translate>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function Download(): ReactNode {
+  return (
+    <section className={`${styles.section} ${styles.sectionTinted} ${styles.download}`}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          <Translate id="home.download.title">今天就踏出第一小步</Translate>
+        </Heading>
+        <StoreButtons />
+        <p className={styles.disclaimer}>
+          <Translate id="home.download.disclaimer">
+            訓練請量力而為。身體不適、懷孕或有傷病時，請先諮詢醫師或專業人員。
+          </Translate>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+export default function Home(): ReactNode {
+  const { siteConfig } = useDocusaurusContext();
+  // 導覽列從其他頁連到 /#features、/#download：這兩個錨點是一般 div/section，
+  // 要主動登記，建置時的錨點檢查才找得到。
+  const brokenLinks = useBrokenLinks();
+  brokenLinks.collectAnchor("features");
+  brokenLinks.collectAnchor("download");
+  brokenLinks.collectAnchor("characters");
+  return (
+    <Layout title={siteConfig.tagline} description={siteConfig.tagline}>
+      <Hero />
+      <main>
+        <Characters />
+        <Features />
+        <Screens />
+        <ShareCards />
+        <Privacy />
+        <Download />
+      </main>
+    </Layout>
+  );
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <!-- TinyDoer 標誌：小寫 t＝身體，往下彎的橫筆＝被拉開的彈力繩，橘點＝頭。與 lib/brand/logo.dart 同步。 -->
+  <g fill="none" stroke="#2E9D8F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 40 L50 72 Q50 84 64 84"/>
+    <path d="M22 40 Q50 58 78 40"/>
+  </g>
+  <circle cx="50" cy="19" r="12" fill="#FFC83D"/>
+</svg>

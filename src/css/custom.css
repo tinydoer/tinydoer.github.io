@@ -1,0 +1,98 @@
+/* TinyDoer 品牌色，與 tinydoer-mobile/lib/brand/logo.dart 的 BrandColors 一致。 */
+
+:root {
+  --td-teal: #2e9d8f;
+  --td-teal-deep: #0f5e55;
+  --td-teal-light: #5cc4b4;
+  --td-teal-wash: #e3f4f1;
+  --td-spark: #ffc83d;
+  --td-ink: #14302c;
+  --td-ink-soft: #3d5551;
+  --td-muted: #5c6f6b;
+  --td-surface: #f5f8f7;
+
+  --ifm-color-primary: #2e9d8f;
+  --ifm-color-primary-dark: #298d81;
+  --ifm-color-primary-darker: #27857a;
+  --ifm-color-primary-darkest: #206e64;
+  --ifm-color-primary-light: #32ad9d;
+  --ifm-color-primary-lighter: #35b5a4;
+  --ifm-color-primary-lightest: #46c2b2;
+  --ifm-font-color-base: var(--td-ink);
+  --ifm-heading-color: var(--td-ink);
+  --ifm-font-family-base: system-ui, -apple-system, "PingFang TC", "Noto Sans TC",
+    "Microsoft JhengHei", sans-serif;
+  --ifm-navbar-height: 4rem;
+}
+
+.navbar__title {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.navbar__download-cta {
+  background: var(--td-teal);
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 0.35rem 1rem !important;
+  margin-left: 0.5rem;
+  font-weight: 700;
+}
+
+.navbar__download-cta:hover {
+  background: var(--td-teal-deep);
+  text-decoration: none;
+}
+
+.footer--dark {
+  --ifm-footer-background-color: var(--td-ink);
+}
+
+/* 內文頁（隱私權政策、支援）。 */
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+}
+
+/* 右上角語言選單只留地球圖示：文字用 font-size: 0 藏起來（aria-label 在
+   src/theme/NavbarItem/LocaleDropdownNavbarItem 補上），下拉箭頭也拿掉。
+   手機版側欄選單不受影響，照樣顯示語言名稱。 */
+.navbar__link.navbar__locale {
+  font-size: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* 外層 .dropdown 比圖示高，用 flex 置中，圖示才會跟「下載 App」按鈕對齊。 */
+.navbar__item.dropdown:has(> .navbar__locale) {
+  display: inline-flex;
+  align-items: center;
+}
+
+.navbar__link.navbar__locale svg {
+  margin-right: 0;
+}
+
+.navbar__link.navbar__locale::after {
+  display: none;
+}
+
+/* 文章裡的插畫與動作示範：圓角、置中，不超過內文寬度。 */
+.markdown img {
+  display: block;
+  max-width: 100%;
+  margin: 1.5rem auto 0.5rem;
+  border-radius: 16px;
+}
+
+.markdown img + em,
+.markdown p > img + em {
+  display: block;
+  text-align: center;
+  color: var(--td-muted);
+  font-size: 0.9rem;
+}

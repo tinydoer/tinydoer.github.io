@@ -1,0 +1,26 @@
+# 標籤一律在這裡定義（config 的 onInlineTags: "throw"）。英文標籤名在
+# i18n/en/docusaurus-plugin-content-blog/tags.yml。
+習慣養成:
+  label: 習慣養成
+  permalink: /habits
+  description: 怎麼讓運動和健康的小習慣持續下去
+
+徒手訓練:
+  label: 徒手訓練
+  permalink: /bodyweight
+  description: 不用器材、在家就能練的動作
+
+彈力繩:
+  label: 彈力繩
+  permalink: /resistance-bands
+  description: 彈力繩的挑選、使用與訓練
+
+健康生活:
+  label: 健康生活
+  permalink: /healthy-living
+  description: 久坐、體態、活動量等日常健康主題
+
+長輩運動:
+  label: 長輩運動
+  permalink: /older-adults
+  description: 給長輩與陪伴家人的安全運動建議

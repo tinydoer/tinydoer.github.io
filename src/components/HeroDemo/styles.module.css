@@ -1,0 +1,132 @@
+.demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.phone {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 32px;
+  border: 6px solid var(--td-ink);
+  box-shadow: 0 20px 48px rgba(20, 48, 44, 0.22);
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.demo:hover .phone {
+  transform: translateY(-4px);
+}
+
+.screen {
+  position: relative;
+  aspect-ratio: 461 / 1000;
+}
+
+.shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: scale(1.02);
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s ease;
+}
+
+.shotActive {
+  opacity: 1;
+  transform: none;
+}
+
+/* App 截圖底部約 9.5% 是分頁列，平分成四格。 */
+.hotspots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 9.5%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.hotspot {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hotspot:hover {
+  background: rgba(46, 157, 143, 0.08);
+}
+
+.tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(20, 48, 44, 0.1);
+}
+
+.tab {
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  background: transparent;
+  color: var(--td-muted);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.tab:hover {
+  color: var(--td-teal-deep);
+}
+
+.tabActive {
+  background: var(--td-teal);
+  color: #fff;
+}
+
+.tabActive:hover {
+  color: #fff;
+}
+
+/* 自動輪播時，目前的按鈕底部有一條進度線，看得出下一張何時出現。 */
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.75);
+  transform-origin: left;
+  animation: fill linear forwards;
+}
+
+@keyframes fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shot,
+  .phone {
+    transition: none;
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "contact.pending": {
+    "message": "(contact email coming soon)"
+  },
+  "home.store.download": {
+    "message": "Download on"
+  },
+  "home.store.comingSoon": {
+    "message": "Coming soon to"
+  },
+  "home.hero.localName": {
+    "message": "Tiny steps, real practice"
+  },
+  "home.hero.tagline": {
+    "message": "Five minutes a day, one skill at a time."
+  },
+  "home.hero.lead": {
+    "message": "TinyDoer turns bodyweight and resistance-band training into skill trees. {trees} trees and {skills} skills, starting from wall push-ups. Hit your target twice in a row to unlock the next step. No gym, no long sessions."
+  },
+  "home.feature.tree.title": {
+    "message": "Six skill trees"
+  },
+  "home.feature.tree.body": {
+    "message": "Push, pull, legs, core, posture and balance, each starting from the easiest step and building up to archer push-ups, pull-ups and single-leg squats."
+  },
+  "home.feature.demo.title": {
+    "message": "Illustrated demos"
+  },
+  "home.feature.demo.body": {
+    "message": "Every exercise has an animated illustration that highlights the muscles worked and the key cues. The demo character can be a person, or a cat, bear, shiba, rabbit or Formosan black bear."
+  },
+  "home.feature.plan.title": {
+    "message": "Today's plan, ready"
+  },
+  "home.feature.plan.body": {
+    "message": "Your plan fits your time, equipment and goal, and adjusts when it feels too easy or too hard. Short on time? Tiny mode lets one exercise count."
+  },
+  "home.feature.band.title": {
+    "message": "Any band works"
+  },
+  "home.feature.band.body": {
+    "message": "Enter your bands' colours and resistance, and TinyDoer maps them to levels, whatever the brand."
+  },
+  "home.feature.stats.title": {
+    "message": "See your progress"
+  },
+  "home.feature.stats.body": {
+    "message": "Streaks, weekly training days, a calendar, balance across body areas and personal bests add up little by little."
+  },
+  "home.feature.reminder.title": {
+    "message": "Gentle daily reminders"
+  },
+  "home.feature.reminder.body": {
+    "message": "A nudge at the time you choose, and silence on days you've already trained."
+  },
+  "home.features.title": {
+    "message": "Every tiny step counts"
+  },
+  "home.screens.today": {
+    "message": "Today's plan"
+  },
+  "home.screens.stats": {
+    "message": "Training stats"
+  },
+  "home.screens.calendar": {
+    "message": "Training calendar"
+  },
+  "home.screens.title": {
+    "message": "Your training at a glance"
+  },
+  "home.share.title": {
+    "message": "Share exercise cards with family"
+  },
+  "home.share.body": {
+    "message": "Turn any exercise into an image or an animated GIF and send it on LINE or any messenger. Friends see right away how to do it and what it works. Switch the demo character to a cute animal and the card changes too."
+  },
+  "home.privacy.title": {
+    "message": "Your records stay on your phone"
+  },
+  "home.privacy.body": {
+    "message": "No account, no internet connection, no ads, no tracking. Every training record lives only on your phone. Moving to a new phone? Bring it along with a backup file."
+  },
+  "home.download.title": {
+    "message": "Take your first tiny step today"
+  },
+  "home.download.disclaimer": {
+    "message": "Train within your limits. If you feel unwell, are pregnant or have an injury or medical condition, consult a doctor or qualified professional first."
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "This page crashed.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archive",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archive",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Scroll back to top",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Blog list page navigation",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Newer entries",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Older entries",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Blog post page navigation",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Newer post",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Older post",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "View all tags",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "system mode",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "light mode",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "dark mode",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Switch between dark and light mode (currently {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count} items",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Breadcrumbs",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Docs pages",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Previous",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Next",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "One doc tagged|{count} docs tagged",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} with \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "This is unreleased documentation for {siteTitle} {versionLabel} version.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "This is documentation for {siteTitle} {versionLabel}, which is no longer actively maintained.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "For up-to-date documentation, see the {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "latest version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Edit this page",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Direct link to {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " on {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " by {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Last updated{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versions",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Page Not Found",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Close",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "caution",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "danger",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "note",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "tip",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "warning",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Blog recent posts navigation",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expand sidebar category '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Collapse sidebar category '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Main",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Languages",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "We could not find what you were looking for.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Please contact the owner of the site that linked you to the original URL and let them know their link is broken.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "On this page",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "One min read|{readingTime} min read",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Toggle word wrap",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Home page",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Read more",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Read more about {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copy",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copied",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copy code to clipboard",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Docs sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Collapse sidebar",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Collapse sidebar",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Close navigation bar",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Toggle navigation bar",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Back to main menu",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expand sidebar",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expand sidebar",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "One post|{count} posts",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} tagged with \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View all authors",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Unlisted page",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Try again",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Skip to main content",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  },
+  "navbar.localeDropdown.ariaLabel": {
+    "message": "Choose language"
+  },
+  "home.demo.tablist": {
+    "message": "App screens"
+  },
+  "home.demo.tab.today": {
+    "message": "Today"
+  },
+  "home.demo.tab.learn": {
+    "message": "Learn"
+  },
+  "home.demo.tab.records": {
+    "message": "Records"
+  },
+  "home.demo.tab.settings": {
+    "message": "Settings"
+  },
+  "home.hero.characters": {
+    "message": "Swap the demo character for one of 5 cute animals"
+  },
+  "home.feature.balance.title": {
+    "message": "Balance training for steadier feet"
+  },
+  "home.feature.balance.body": {
+    "message": "Start by standing on one leg while holding a chair, then build up to a heel-to-toe stand, a single-leg stand and a heel-to-toe walk. WHO recommends balance training every week for people 65 and over."
+  },
+  "home.feature.easy.title": {
+    "message": "Easy mode"
+  },
+  "home.feature.easy.body": {
+    "message": "One switch for larger text, bigger buttons and slower demos. It's offered the first time the app opens, so parents can use it on their own."
+  },
+  "home.feature.theme.title": {
+    "message": "Light or dark"
+  },
+  "home.feature.theme.body": {
+    "message": "Follow your phone's setting, or always use light or dark. Dark is easier on the eyes for evening workouts."
+  },
+  "home.characters.human": {
+    "message": "Person"
+  },
+  "home.characters.cat": {
+    "message": "Cat"
+  },
+  "home.characters.bear": {
+    "message": "Bear"
+  },
+  "home.characters.shiba": {
+    "message": "Shiba"
+  },
+  "home.characters.title": {
+    "message": "Five cute animals to train with"
+  },
+  "home.characters.body": {
+    "message": "Every exercise demo can be played by a cat, bear, shiba, rabbit, or a Formosan black bear with the white V on its chest. They share a person's proportions, so every joint angle stays easy to read, and the cards and GIFs you share on LINE switch too, which makes them more fun to send to family and friends."
+  },
+  "home.characters.alt": {
+    "message": "All six demo characters, a person, cat, bear, shiba, rabbit and Formosan black bear, doing a squat together"
+  },
+  "home.share.card.human": {
+    "message": "Person"
+  },
+  "home.share.card.cat": {
+    "message": "Cat"
+  },
+  "home.share.card.bear": {
+    "message": "Bear"
+  },
+  "home.share.card.shiba": {
+    "message": "Shiba"
+  },
+  "home.share.carousel": {
+    "message": "carousel"
+  },
+  "home.share.carouselLabel": {
+    "message": "Share cards with different characters"
+  },
+  "home.share.card.alt": {
+    "message": "Animated share card with the {name} demo character"
+  },
+  "home.share.prev": {
+    "message": "Previous card"
+  },
+  "home.share.next": {
+    "message": "Next card"
+  },
+  "home.characters.rabbit": {
+    "message": "Rabbit"
+  },
+  "home.characters.formosanBear": {
+    "message": "Formosan bear"
+  },
+  "home.share.card.rabbit": {
+    "message": "Rabbit"
+  },
+  "home.share.card.formosanBear": {
+    "message": "Formosan bear"
+  },
+  "home.characters.onboardingAlt": {
+    "message": "The app's first onboarding page: the easy mode switch and the demo character picker"
+  },
+  "home.characters.pickTitle": {
+    "message": "Pick one the moment you open the app"
+  },
+  "home.characters.pickBody": {
+    "message": "The very first page of the app lets you choose a character to train with, right next to the easy mode switch. Change your mind any time in Settings."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": {
+    "message": "TinyDoer",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "TinyDoer",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.功能": {
+    "message": "Features",
+    "description": "Navbar item with label 功能"
+  },
+  "item.label.支援": {
+    "message": "Support",
+    "description": "Navbar item with label 支援"
+  },
+  "item.label.隱私權": {
+    "message": "Privacy",
+    "description": "Navbar item with label 隱私權"
+  },
+  "item.label.下載 App": {
+    "message": "Get the app",
+    "description": "Navbar item with label 下載 App"
+  },
+  "item.label.文章": {
+    "message": "Articles",
+    "description": "Navbar item with label 文章"
+  }
+}
