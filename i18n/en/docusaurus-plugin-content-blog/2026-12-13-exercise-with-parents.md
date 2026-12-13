@@ -57,7 +57,7 @@ Send today's move to the family group chat, or share each other's progress. Tiny
 
 ![An animated TinyDoer share card with the shiba doing a supported single-leg stand](/img/cards/shiba_en.gif)
 
-*Tap share at the top right of any skill page in TinyDoer to make a card or GIF like this. The demo character can be a person, or a cat, bear, shiba, rabbit or Formosan black bear.*
+*Tap share at the top right of any skill page in TinyDoer to make a card or GIF like this. The demo character can be the Newbie, Director Cat, Manager Bear, Chief Shiba, HR Bunny or Boss Bear.*
 
 You can also set up a **daily reminder** on their phone: pick a time when they're free, and it stays quiet on days they've already trained.
 

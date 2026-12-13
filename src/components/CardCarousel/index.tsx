@@ -14,27 +14,27 @@ import styles from "./styles.module.css";
 const CARDS = [
   {
     character: "human",
-    name: translate({ id: "home.share.card.human", message: "人" }),
+    name: translate({ id: "home.share.card.human", message: "新人" }),
   },
   {
     character: "cat",
-    name: translate({ id: "home.share.card.cat", message: "貓" }),
+    name: translate({ id: "home.share.card.cat", message: "貓總監" }),
   },
   {
     character: "bear",
-    name: translate({ id: "home.share.card.bear", message: "熊" }),
+    name: translate({ id: "home.share.card.bear", message: "熊經理" }),
   },
   {
     character: "shiba",
-    name: translate({ id: "home.share.card.shiba", message: "柴犬" }),
+    name: translate({ id: "home.share.card.shiba", message: "柴犬課長" }),
   },
   {
     character: "rabbit",
-    name: translate({ id: "home.share.card.rabbit", message: "兔子" }),
+    name: translate({ id: "home.share.card.rabbit", message: "兔子人資" }),
   },
   {
     character: "formosanBear",
-    name: translate({ id: "home.share.card.formosanBear", message: "台灣黑熊" }),
+    name: translate({ id: "home.share.card.formosanBear", message: "黑熊董仔" }),
   },
 ] as const;
 

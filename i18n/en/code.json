@@ -15,7 +15,7 @@
     "message": "Five minutes a day, starting with one tiny move."
   },
   "home.hero.lead": {
-    "message": "A home micro-workout app for everyone. Sitting all day and never built an exercise habit? {trees} skill trees and {skills} skills start with moves you can already do, like wall push-ups, and build strength, mobility and the habit itself. No gym needed: train at home or at the office."
+    "message": "A home and office micro-workout app for everyone. Sitting all day and never built an exercise habit? {trees} skill trees and {skills} skills start with moves you can already do, like wall push-ups, and build strength, mobility and the habit itself. No gym needed: train at home or at the office."
   },
   "home.feature.tree.title": {
     "message": "Seven skill trees"
@@ -27,7 +27,7 @@
     "message": "Illustrated demos"
   },
   "home.feature.demo.body": {
-    "message": "Every exercise has an animated illustration that highlights the muscles worked and the key cues. The demo character can be a person, or a cat, bear, shiba, rabbit or Formosan black bear."
+    "message": "Every exercise has an animated illustration that highlights the muscles worked and the key cues. The demo character can be the Newbie, or Director Cat, Manager Bear, Chief Shiba, HR Bunny or Boss Bear."
   },
   "home.feature.plan.title": {
     "message": "Today's plan, ready"
@@ -66,7 +66,7 @@
     "message": "Share exercise cards with family"
   },
   "home.share.body": {
-    "message": "Turn any exercise into an image or an animated GIF and share it on social media or any messaging app. Friends see right away how to do it and what it works. Switch the demo character to a cute animal and the card changes too."
+    "message": "Turn any exercise into an image or an animated GIF and share it on social media or any messaging app. Friends see right away how to do it and what it works. Switch the demo character to Chief Shiba or Boss Bear and the card changes too."
   },
   "home.privacy.title": {
     "message": "Your records stay on your phone"
@@ -426,7 +426,7 @@
     "message": "Settings"
   },
   "home.hero.characters": {
-    "message": "Swap the demo character for one of 5 cute animals"
+    "message": "Director Cat, Chief Shiba and 3 more animal coworkers train with you"
   },
   "home.feature.balance.title": {
     "message": "Balance training for steadier feet"
@@ -441,37 +441,37 @@
     "message": "One switch for larger text, bigger buttons and slower demos. It's offered the first time the app opens, so parents can use it on their own."
   },
   "home.characters.human": {
-    "message": "Person"
+    "message": "Newbie"
   },
   "home.characters.cat": {
-    "message": "Cat"
+    "message": "Director Cat"
   },
   "home.characters.bear": {
-    "message": "Bear"
+    "message": "Manager Bear"
   },
   "home.characters.shiba": {
-    "message": "Shiba"
+    "message": "Chief Shiba"
   },
   "home.characters.title": {
-    "message": "Five cute animals to train with"
+    "message": "Office coworkers to train with"
   },
   "home.characters.body": {
-    "message": "Every exercise demo can be played by a cat, bear, shiba, rabbit, or a Formosan black bear with the white V on its chest. They share a person's proportions, so every joint angle stays easy to read, and the cards and GIFs you share on social media or messaging apps switch too, which makes them more fun to send to family and friends."
+    "message": "Besides the Newbie, Director Cat, Manager Bear, Chief Shiba, HR Bunny, and Boss Bear, a Formosan black bear with the white V on its chest, can all lead your demos. They share a person's proportions, so every joint angle stays easy to read, and the cards and GIFs you share on social media or messaging apps switch too, which makes them more fun to send to your work chat, family and friends."
   },
   "home.characters.alt": {
-    "message": "All six demo characters, a person, cat, bear, shiba, rabbit and Formosan black bear, doing a squat together"
+    "message": "All six demo characters, the Newbie, Director Cat, Manager Bear, Chief Shiba, HR Bunny and Boss Bear, doing a squat together"
   },
   "home.share.card.human": {
-    "message": "Person"
+    "message": "Newbie"
   },
   "home.share.card.cat": {
-    "message": "Cat"
+    "message": "Director Cat"
   },
   "home.share.card.bear": {
-    "message": "Bear"
+    "message": "Manager Bear"
   },
   "home.share.card.shiba": {
-    "message": "Shiba"
+    "message": "Chief Shiba"
   },
   "home.share.carousel": {
     "message": "carousel"
@@ -489,16 +489,16 @@
     "message": "Next card"
   },
   "home.characters.rabbit": {
-    "message": "Rabbit"
+    "message": "HR Bunny"
   },
   "home.characters.formosanBear": {
-    "message": "Formosan bear"
+    "message": "Boss Bear"
   },
   "home.share.card.rabbit": {
-    "message": "Rabbit"
+    "message": "HR Bunny"
   },
   "home.share.card.formosanBear": {
-    "message": "Formosan bear"
+    "message": "Boss Bear"
   },
   "home.characters.onboardingAlt": {
     "message": "The app's first onboarding page: the easy mode switch and the demo character picker"
@@ -519,7 +519,7 @@
     "message": "The app never goes online and never sends anything on its own. Whether to share, and with whom, is up to you."
   },
   "home.report.alt": {
-    "message": "Today's progress card: a shiba demonstrating today's three exercises, with 3 exercises, 12 min, 3 days this week, and a newly mastered skill"
+    "message": "Today's progress card: Chief Shiba demonstrating today's three exercises, with 3 exercises, 12 min, 3 days this week, and a newly mastered skill"
   },
   "home.audience.desk.title": {
     "message": "Desk workers"

@@ -119,14 +119,14 @@ function Hero(): ReactNode {
               }}
             >
               {
-                "全民居家微運動養成 App。整天坐著、一直沒養成運動習慣？{trees} 棵技能樹、{skills} 個技能，從牆壁伏地挺身這種做得到的小動作開始，逐步建立肌力、活動力與運動習慣。不用上健身房，在家或辦公室就能練。"
+                "全民居家和辦公室微運動養成 App。整天坐著、一直沒養成運動習慣？{trees} 棵技能樹、{skills} 個技能，從牆壁伏地挺身這種做得到的小動作開始，逐步建立肌力、活動力與運動習慣。不用上健身房，在家或辦公室就能練。"
               }
             </Translate>
           </p>
           <a className={styles.heroPill} href="#characters">
             <PawPrint size={18} strokeWidth={2} aria-hidden />
             <Translate id="home.hero.characters">
-              示範角色可以換成 5 種可愛動物
+              貓總監、柴犬課長等 5 位動物同事陪你練
             </Translate>
           </a>
           <div id="download">
@@ -198,7 +198,7 @@ function Features(): ReactNode {
       body: translate({
         id: "home.feature.demo.body",
         message:
-          "每個動作都有會動的圖解，標出練到的部位與動作重點。示範角色可以選人，也可以換成貓、熊、柴犬、兔子或台灣黑熊。",
+          "每個動作都有會動的圖解，標出練到的部位與動作重點。示範角色可以選新人，也可以換成貓總監、熊經理、柴犬課長、兔子人資或黑熊董仔。",
       }),
     },
     {
@@ -352,12 +352,12 @@ function Audience(): ReactNode {
 function Characters(): ReactNode {
   const onboarding = useScreen("onboarding");
   const names = [
-    translate({ id: "home.characters.human", message: "人" }),
-    translate({ id: "home.characters.cat", message: "貓" }),
-    translate({ id: "home.characters.bear", message: "熊" }),
-    translate({ id: "home.characters.shiba", message: "柴犬" }),
-    translate({ id: "home.characters.rabbit", message: "兔子" }),
-    translate({ id: "home.characters.formosanBear", message: "台灣黑熊" }),
+    translate({ id: "home.characters.human", message: "新人" }),
+    translate({ id: "home.characters.cat", message: "貓總監" }),
+    translate({ id: "home.characters.bear", message: "熊經理" }),
+    translate({ id: "home.characters.shiba", message: "柴犬課長" }),
+    translate({ id: "home.characters.rabbit", message: "兔子人資" }),
+    translate({ id: "home.characters.formosanBear", message: "黑熊董仔" }),
   ];
   return (
     <section id="characters" className={styles.section}>
@@ -367,11 +367,11 @@ function Characters(): ReactNode {
             <PawPrint size={26} strokeWidth={1.75} aria-hidden />
           </div>
           <Heading as="h2">
-            <Translate id="home.characters.title">5 種可愛動物，陪你一起練</Translate>
+            <Translate id="home.characters.title">辦公室同事，陪你一起練</Translate>
           </Heading>
           <p>
             <Translate id="home.characters.body">
-              每個動作的示範角色，都可以換成貓、熊、柴犬、兔子，還有胸前掛著白色 V 字的台灣黑熊。牠們的身體比例和人一樣，關節角度看得一清二楚；分享到社群或通訊軟體的動作圖卡和 GIF 也會跟著換，傳給家人朋友更有趣。
+              新人之外，貓總監、熊經理、柴犬課長、兔子人資，還有胸前掛著白色 V 字的黑熊董仔，都可以當你的示範角色。牠們的身體比例和人一樣，關節角度看得一清二楚；分享到社群或通訊軟體的動作圖卡和 GIF 也會跟著換，傳到公司群組或給家人朋友都更有趣。
             </Translate>
           </p>
         </div>
@@ -380,7 +380,7 @@ function Characters(): ReactNode {
             src={useBaseUrl("/img/characters.gif")}
             alt={translate({
               id: "home.characters.alt",
-              message: "人、貓、熊、柴犬、兔子、台灣黑熊六個示範角色一起做深蹲",
+              message: "新人、貓總監、熊經理、柴犬課長、兔子人資、黑熊董仔六個示範角色一起做深蹲",
             })}
             loading="lazy"
             width={1260}
@@ -432,7 +432,7 @@ function ShareCards(): ReactNode {
           </Heading>
           <p>
             <Translate id="home.share.body">
-              把任何一個動作做成圖卡或會動的 GIF，分享到社群或通訊軟體，傳給家人朋友。對方一看就知道怎麼做、練到哪裡。示範角色換成可愛動物，圖卡也跟著換。
+              把任何一個動作做成圖卡或會動的 GIF，分享到社群或通訊軟體，傳給家人朋友。對方一看就知道怎麼做、練到哪裡。示範角色換成柴犬課長或黑熊董仔，圖卡也跟著換。
             </Translate>
           </p>
         </div>
@@ -476,7 +476,7 @@ function FamilyReport(): ReactNode {
             alt={translate({
               id: "home.report.alt",
               message:
-                "今日成果圖卡：柴犬示範今天的三個動作，寫著練了 3 個動作、12 分鐘、本週練了 3 天，以及剛精通的新技能",
+                "今日成果圖卡：柴犬課長示範今天的三個動作，寫著練了 3 個動作、12 分鐘、本週練了 3 天，以及剛精通的新技能",
             })}
           />
         </div>
