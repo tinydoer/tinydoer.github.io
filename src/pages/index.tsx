@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Layout from "@theme/Layout";
 import Heading from "@theme/Heading";
+import Head from "@docusaurus/Head";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import useBrokenLinks from "@docusaurus/useBrokenLinks";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
@@ -102,7 +103,7 @@ function Hero(): ReactNode {
           <Heading as="h1" className={styles.heroTitle}>
             TinyDoer
             <span className={styles.heroLocalName}>
-              <Translate id="home.hero.localName">微小實踐</Translate>
+              <Translate id="home.hero.localName">日日微動</Translate>
             </span>
           </Heading>
           <p className={styles.heroTagline}>
@@ -528,6 +529,8 @@ function Download(): ReactNode {
 
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
+  const homeTitle = siteConfig.customFields?.homeTitle as string;
+  const homeDescription = siteConfig.customFields?.homeDescription as string;
   // 導覽列從其他頁連到 /#features、/#download：這兩個錨點是一般 div/section，
   // 要主動登記，建置時的錨點檢查才找得到。
   const brokenLinks = useBrokenLinks();
@@ -535,7 +538,12 @@ export default function Home(): ReactNode {
   brokenLinks.collectAnchor("download");
   brokenLinks.collectAnchor("characters");
   return (
-    <Layout title={siteConfig.tagline} description={siteConfig.tagline}>
+    <Layout description={homeDescription}>
+      {/* Layout 的 title 會自動加「| 網站名稱」；首頁用完整的 SEO 標題取代。 */}
+      <Head>
+        <title>{homeTitle}</title>
+        <meta property="og:title" content={homeTitle} />
+      </Head>
       <Hero />
       <main>
         <Audience />

@@ -61,8 +61,8 @@ const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" 
   <g transform="translate(140 215) scale(2)">${markInner
     .replace(/stroke="#2E9D8F"/g, 'stroke="#FFFFFF"')}</g>
   <text x="460" y="300" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="104" fill="#14302C" letter-spacing="-2">TinyDoer</text>
-  <text x="464" y="385" font-family="PingFang TC, Heiti TC, sans-serif" font-weight="600" font-size="56" fill="#5C6F6B">微小實踐</text>
-  <text x="464" y="465" font-family="PingFang TC, Heiti TC, sans-serif" font-weight="600" font-size="38" fill="#0F5E55">每天一小步的徒手與彈力繩訓練</text>
+  <text x="464" y="385" font-family="PingFang TC, Heiti TC, sans-serif" font-weight="600" font-size="56" fill="#5C6F6B">日日微動</text>
+  <text x="464" y="465" font-family="PingFang TC, Heiti TC, sans-serif" font-weight="600" font-size="38" fill="#0F5E55">每天 5 分鐘的居家和辦公室微運動</text>
 </svg>`;
 await sharp(Buffer.from(card))
   .flatten({ background: "#E3F4F1" })

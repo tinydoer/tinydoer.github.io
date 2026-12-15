@@ -1,6 +1,6 @@
 # TinyDoer 官網
 
-TinyDoer 微小實踐的官方網站，以 Docusaurus 建置，部署於 https://www.tinydoer.com
+TinyDoer 日日微動的官方網站，以 Docusaurus 建置，部署於 https://www.tinydoer.com
 （GitHub Pages）。
 
 ```bash
